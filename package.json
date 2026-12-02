@@ -1,0 +1,9 @@
+{
+  "name": "linentag",
+  "private": true,
+  "description": "Runs the API in server/ for hosts that build from the repository root (Homedroid). Vercel builds server/ and website/ directly and ignores this file.",
+  "scripts": {
+    "build": "cd server && npm ci && npm run build",
+    "start": "cd server && npm run migrate:prod && npm start"
+  }
+}
